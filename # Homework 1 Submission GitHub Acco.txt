@@ -1,0 +1,15 @@
+# Homework 1 Submission: GitHub Account and Other Info
+## Information
+- **Name**: Charlie Skinner
+- **GitHub Username**: Charlie-Skinner
+## Skills and Experience
+- **Programming Skills**: Python, SQL, R
+- **Other Relevant Experience**: Math
+## Availability
+- **Weekly Availability**: MW after 6, TThFS after 2 
+- **Preferred Meeting Times**: Tuesday or Thursday 
+## Interests
+- **Personal Interests**: Music, Bitcoin, History
+- **Project Preferences**: none 
+## Fun Fact
+- **Something Interesting About You**: I’m very important. I have many leather-bound books, and my apartment smells of rich mahogany.
